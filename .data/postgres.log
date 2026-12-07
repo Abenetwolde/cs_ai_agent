@@ -92,3 +92,40 @@
 2026-11-26 16:17:09.167 UTC [2484280] LOG:  checkpoint complete: wrote 17 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.706 s, sync=0.003 s, total=1.713 s; sync files=16, longest=0.002 s, average=0.001 s; distance=38 kB, estimate=171 kB; lsn=0/1D3A128, redo lsn=0/1D38728
 2026-11-26 16:22:07.243 UTC [2484280] LOG:  checkpoint starting: time
 2026-11-26 16:22:07.852 UTC [2484280] LOG:  checkpoint complete: wrote 6 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.603 s, sync=0.002 s, total=0.609 s; sync files=7, longest=0.001 s, average=0.001 s; distance=18 kB, estimate=156 kB; lsn=0/1D3D048, redo lsn=0/1D3CFF0
+2026-11-26 16:37:08.041 UTC [2484280] LOG:  checkpoint starting: time
+2026-11-26 16:37:09.453 UTC [2484280] LOG:  checkpoint complete: wrote 14 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.406 s, sync=0.003 s, total=1.412 s; sync files=14, longest=0.002 s, average=0.001 s; distance=28 kB, estimate=143 kB; lsn=0/1D442B8, redo lsn=0/1D44260
+2026-11-26 16:42:08.515 UTC [2484280] LOG:  checkpoint starting: time
+2026-11-26 16:42:11.331 UTC [2484280] LOG:  checkpoint complete: wrote 28 buffers (0.2%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=2.810 s, sync=0.004 s, total=2.817 s; sync files=21, longest=0.003 s, average=0.001 s; distance=121 kB, estimate=141 kB; lsn=0/1D62A58, redo lsn=0/1D62A00
+2026-11-27 11:45:17.976 UTC [1597614] FATAL:  terminating connection due to administrator command
+2026-11-27 11:45:17.976 UTC [1599439] FATAL:  terminating connection due to administrator command
+2026-11-27 11:45:17.976 UTC [2484276] LOG:  received smart shutdown request
+2026-11-27 11:45:17.976 UTC [1599437] FATAL:  terminating connection due to administrator command
+2026-11-27 11:45:17.989 UTC [2484276] LOG:  background worker "logical replication launcher" (PID 2484285) exited with exit code 1
+2026-11-27 11:45:18.002 UTC [2484280] LOG:  shutting down
+2026-11-27 11:45:18.003 UTC [2484280] LOG:  checkpoint starting: shutdown immediate
+2026-11-27 11:45:18.009 UTC [2484280] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.008 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=127 kB; lsn=0/1D62B08, redo lsn=0/1D62B08
+2026-11-27 11:45:18.031 UTC [2484276] LOG:  database system is shut down
+2026-11-27 11:51:32.062 UTC [18784] LOG:  starting PostgreSQL 18.4 (Ubuntu 18.4-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit
+2026-11-27 11:51:32.063 UTC [18784] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-11-27 11:51:32.065 UTC [18784] LOG:  listening on Unix socket "/home/ubuntu/Documents/AiMl/AddisAI/.data/pgsocket/.s.PGSQL.55432"
+2026-11-27 11:51:32.071 UTC [18790] LOG:  database system was shut down at 2026-11-27 11:45:18 UTC
+2026-11-27 11:51:32.076 UTC [18784] LOG:  database system is ready to accept connections
+2026-11-27 11:56:32.119 UTC [18788] LOG:  checkpoint starting: time
+2026-11-27 11:56:32.225 UTC [18788] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.002 s, total=0.107 s; sync files=3, longest=0.001 s, average=0.001 s; distance=5 kB, estimate=5 kB; lsn=0/1D642E0, redo lsn=0/1D64288
+2026-11-27 12:36:32.774 UTC [18788] LOG:  checkpoint starting: time
+2026-11-27 12:36:32.881 UTC [18788] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.001 s, total=0.107 s; sync files=2, longest=0.001 s, average=0.001 s; distance=6 kB, estimate=6 kB; lsn=0/1D65BC8, redo lsn=0/1D65B70
+2026-11-27 13:11:33.448 UTC [18788] LOG:  checkpoint starting: time
+2026-11-27 13:11:33.555 UTC [18788] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.102 s, sync=0.001 s, total=0.108 s; sync files=2, longest=0.001 s, average=0.001 s; distance=6 kB, estimate=6 kB; lsn=0/1D675C8, redo lsn=0/1D67570
+2026-11-27 13:16:33.643 UTC [18788] LOG:  checkpoint starting: time
+2026-11-27 13:16:33.749 UTC [18788] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.101 s, sync=0.002 s, total=0.106 s; sync files=1, longest=0.002 s, average=0.002 s; distance=2 kB, estimate=6 kB; lsn=0/1D67DE8, redo lsn=0/1D67D90
+2026-11-27 15:51:35.943 UTC [18788] LOG:  checkpoint starting: time
+2026-11-27 15:51:37.355 UTC [18788] LOG:  checkpoint complete: wrote 14 buffers (0.1%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.406 s, sync=0.002 s, total=1.412 s; sync files=12, longest=0.001 s, average=0.001 s; distance=44 kB, estimate=44 kB; lsn=0/1D72FD8, redo lsn=0/1D72F80
+2026-11-28 07:12:34.287 UTC [18784] LOG:  received smart shutdown request
+2026-11-28 07:12:34.287 UTC [266768] FATAL:  terminating connection due to administrator command
+2026-11-28 07:12:34.287 UTC [265094] FATAL:  terminating connection due to administrator command
+2026-11-28 07:12:34.288 UTC [266769] FATAL:  terminating connection due to administrator command
+2026-11-28 07:12:34.293 UTC [18784] LOG:  background worker "logical replication launcher" (PID 18793) exited with exit code 1
+2026-11-28 07:12:34.298 UTC [18788] LOG:  shutting down
+2026-11-28 07:12:34.299 UTC [18788] LOG:  checkpoint starting: shutdown immediate
+2026-11-28 07:12:34.306 UTC [18788] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.009 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=40 kB; lsn=0/1D73088, redo lsn=0/1D73088
+2026-11-28 07:12:34.323 UTC [18784] LOG:  database system is shut down

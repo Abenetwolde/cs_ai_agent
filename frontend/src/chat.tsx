@@ -546,7 +546,7 @@ export function ChatWidget({ profile, setProfile, language, setLanguage, initial
               <p>Ask about order tracking, coffee roasting, warranty, returns, or product advice.<br />Answers are grounded directly in our store knowledge base.</p>
               <div className="suggestions">
                 <button onClick={() => send('What is in my shopping cart?')}>
-                  <span><ShoppingBag size={15} /></span> What is in my shopping cart?
+                  <span><ShoppingBag size={15} /></span> What is in my shopping cart?               
                 </button>
                 <button onClick={() => send('Browse Ethiopian coffees and tech gadgets')}>
                   <span><Sparkles size={15} /></span> Browse catalog products
