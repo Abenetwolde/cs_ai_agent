@@ -91,3 +91,17 @@ class CartItem(Base):
     quantity: Mapped[int] = mapped_column(Integer, default=1)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+
+
+class CsatRating(Base):
+    """Customer satisfaction rating on an individual AI response."""
+    __tablename__ = "csat_ratings"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    message_id: Mapped[int] = mapped_column(ForeignKey("chat_messages.id", ondelete="CASCADE"), index=True, nullable=False)
+    session_id: Mapped[str] = mapped_column(ForeignKey("chat_sessions.id", ondelete="CASCADE"), index=True, nullable=False)
+    user_id: Mapped[str] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True, nullable=False)
+    rating: Mapped[int] = mapped_column(Integer, nullable=False)  # 1 = thumbs up, 0 = thumbs down
+    feedback_text: Mapped[str | None] = mapped_column(Text, nullable=True)
+    active_model: Mapped[str | None] = mapped_column(String(60), nullable=True)
+    confidence_score: Mapped[float | None] = mapped_column(Float, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)

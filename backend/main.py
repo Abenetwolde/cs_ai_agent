@@ -26,9 +26,10 @@ from sqlalchemy.orm import Session
 ROOT = Path(__file__).parent
 load_dotenv(ROOT / '.env', override=True)
 from backend.agents import gemini_fallback_answer, orchestrate_tools, rewrite_search_query
+from backend.confidence import calculate_confidence, get_uncertainty_suffix
 from backend.db import SessionLocal, engine, get_db
-from backend.models import Base, CartItem, ChatMessage, ChatSession, Order, Product, SupportTicket, User
-from backend.rag import KB_DIR, SUPPORTED_EXTENSIONS, delete_source, ingest_paths, retrieve
+from backend.models import Base, CartItem, ChatMessage, ChatSession, CsatRating, Order, Product, SupportTicket, User
+from backend.rag import KB_DIR, SUPPORTED_EXTENSIONS, delete_source, ingest_paths, retrieve, retrieve_with_scores
 from backend.react_agent import run_react_agent
 from backend.seed import seed_demo_data
 

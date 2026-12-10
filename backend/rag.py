@@ -166,3 +166,10 @@ def retrieve(query: str, k: int = 4) -> list[dict]:
                 matches.append({'text': chunk, 'source': path.name, 'relevance': score / max(1, len(terms))})
     matches.sort(key=lambda item: item['relevance'], reverse=True)
     return matches[:k]
+
+
+def retrieve_with_scores(query: str, k: int = 4) -> tuple[list[dict], list[float]]:
+    """Like retrieve() but also returns the raw relevance scores for confidence calculation."""
+    docs = retrieve(query, k=k)
+    scores = [doc.get('relevance', 0.0) for doc in docs]
+    return docs, scores
